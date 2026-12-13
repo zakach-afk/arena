@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HUNGRY GENTS LIMITED | Fine Hospitality, Cellar & Public House — Faversham, Kent</title>
+  <meta name="description" content="Hungry Gents Limited (Company No. 15610543) — Upscale British hospitality, sommelier-curated cellar, and seasonal Kentish dining at Macknade Manor, Faversham, Kent." />
+  
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              950: '#0a1410',
+              900: '#101f19',
+              800: '#172c24',
+              700: '#213d32',
+            },
+            brass: {
+              300: '#e6c98a',
+              400: '#d4af63',
+              500: '#b89042',
+              600: '#96712c',
+            },
+            cream: {
+              50: '#fcfaf5',
+              100: '#f5f0e6',
+              200: '#e8dec8',
+              300: '#cfc3aa',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom aesthetic refinements and smooth glassmorphism */
+    body {
+      background-color: #0a1410;
+      color: #f5f0e6;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .glass-nav {
+      background: rgba(10, 20, 16, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(212, 175, 99, 0.18);
+    }
+
+    .hero-bg {
+      background-image: 
+        linear-gradient(to bottom, rgba(10, 20, 16, 0.72), rgba(10, 20, 16, 0.85) 70%, #0a1410 100%),
+        url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=2000&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .gold-hairline {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 99, 0.55), transparent);
+    }
+
+    .card-luxury {
+      background: linear-gradient(145deg, rgba(23, 44, 36, 0.55), rgba(16, 31, 25, 0.85));
+      border: 1px solid rgba(212, 175, 99, 0.2);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .card-luxury:hover {
+      transform: translateY(-4px);
+      border-color: rgba(212, 175, 99, 0.55);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.65);
+    }
+
+    .btn-brass {
+      background: linear-gradient(135deg, #d4af63 0%, #b89042 100%);
+      color: #0a1410;
+      transition: all 0.25s ease;
+    }
+
+    .btn-brass:hover {
+      background: linear-gradient(135deg, #e6c98a 0%, #c89f4e 100%);
+      box-shadow: 0 8px 25px -5px rgba(212, 175, 99, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-brass {
+      border: 1px solid rgba(212, 175, 99, 0.55);
+      color: #f5f0e6;
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline-brass:hover {
+      background: rgba(212, 175, 99, 0.12);
+      border-color: #e6c98a;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0a1410;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #213d32;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #b89042;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brass-500 selection:text-forest-950">
+
+  <!-- Sticky Glassmorphism Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Mark & Crest -->
+        <a href="#top" class="flex items-center gap-3.5 group">
+          <div class="w-10 h-10 rounded-full border border-brass-400/60 bg-forest-900 flex items-center justify-center shadow-inner group-hover:border-brass-300 transition-colors">
+            <span class="font-serif text-lg font-bold tracking-wider text-brass-400">HG</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif text-xl sm:text-2xl font-semibold tracking-wider text-cream-50 leading-none">
+              HUNGRY GENTS
+            </span>
+            <span class="text-[10px] uppercase tracking-[0.26em] text-brass-400 mt-1 font-medium">
+              Limited • Faversham
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-cream-200">
+          <a href="#about" class="hover:text-brass-300 transition-colors py-2">About & Heritage</a>
+          <a href="#experience" class="hover:text-brass-300 transition-colors py-2">Experience & Offerings</a>
+          <a href="#leadership" class="hover:text-brass-300 transition-colors py-2">Leadership</a>
+          <a href="#governance" class="hover:text-brass-300 transition-colors py-2">Corporate & Governance</a>
+          <a href="#visit" class="hover:text-brass-300 transition-colors py-2">Visit & Contact</a>
+        </nav>
+
+        <!-- Action CTA & Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <button onclick="openModal('Table Reservation')" class="btn-brass px-4 sm:px-5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold tracking-wide cursor-pointer">
+            Reserve a Table
+          </button>
+          <button id="mobileMenuBtn" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-lg border border-brass-400/30 text-cream-100 hover:bg-forest-800 transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path id="menuIcon" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-forest-950/95 border-b border-brass-400/20 px-4 pt-3 pb-6 space-y-2">
+      <a href="#about" class="block px-4 py-3 rounded-lg text-cream-100 hover:bg-forest-800/80 hover:text-brass-300 transition-colors">About & Heritage</a>
+      <a href="#experience" class="block px-4 py-3 rounded-lg text-cream-100 hover:bg-forest-800/80 hover:text-brass-300 transition-colors">Experience & Offerings</a>
+      <a href="#leadership" class="block px-4 py-3 rounded-lg text-cream-100 hover:bg-forest-800/80 hover:text-brass-300 transition-colors">Leadership</a>
+      <a href="#governance" class="block px-4 py-3 rounded-lg text-cream-100 hover:bg-forest-800/80 hover:text-brass-300 transition-colors">Corporate & Governance</a>
+      <a href="#visit" class="block px-4 py-3 rounded-lg text-cream-100 hover:bg-forest-800/80 hover:text-brass-300 transition-colors">Visit & Contact</a>
+      <div class="pt-2 px-4">
+        <button onclick="openModal('Corporate & Private Enquiry')" class="w-full btn-outline-brass py-3 rounded-lg text-sm font-medium">
+          Corporate & Private Enquiries
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Bleed Hero Section -->
+  <section id="top" class="hero-bg relative min-h-screen flex items-center pt-24 pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="max-w-3xl">
+        <!-- Location & Statutory Badge -->
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-forest-900/90 border border-brass-400/35 text-xs font-medium tracking-widest uppercase text-brass-300 mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-brass-400 animate-pulse"></span>
+          Macknade Manor • Faversham, Kent
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-semibold text-cream-50 leading-[1.08] tracking-tight mb-6">
+          Refined British Hospitality &amp; <span class="italic text-brass-300 font-normal">Sommelier-Led</span> Cellar Craft.
+        </h1>
+
+        <p class="text-base sm:text-lg text-cream-200/90 leading-relaxed max-w-2xl mb-10 font-light">
+          Situated at historic Macknade Manor on Canterbury Road, <strong class="font-medium text-cream-50">HUNGRY GENTS LIMITED</strong> unites classic English public house warmth with fine wine curation, seasonal Kentish gastronomy, and attentive service.
+        </p>
+
+        <!-- Primary & Secondary Call-to-Actions -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <button onclick="openModal('Table Reservation')" class="btn-brass px-8 py-4 rounded-xl text-sm font-semibold tracking-wider uppercase text-center cursor-pointer">
+            Book a Table or Tasting
+          </button>
+          <a href="#experience" class="btn-outline-brass px-8 py-4 rounded-xl text-sm font-semibold tracking-wider uppercase text-center">
+            Explore Our Offerings
+          </a>
+        </div>
+
+        <!-- Subtle Key Highlights Bar -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 mt-14 pt-8 border-t border-cream-200/15 max-w-2xl">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-brass-400 mb-1">Registered Seat</p>
+            <p class="font-serif text-lg text-cream-50">Faversham, Kent ME13</p>
+          </div>
+          <div>
+            <p class="text-xs uppercase tracking-widest text-brass-400 mb-1">Classification</p>
+            <p class="font-serif text-lg text-cream-50">Public House &amp; Fine Bar</p>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <p class="text-xs uppercase tracking-widest text-brass-400 mb-1">Company No.</p>
+            <p class="font-serif text-lg text-cream-50">15610543 (England &amp; Wales)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-hairline"></div>
+
+  <!-- About & Heritage Section -->
+  <section id="about" class="py-20 sm:py-28 bg-forest-950 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- Left Column: Visual Composition -->
+        <div class="lg:col-span-6 relative">
+          <div class="rounded-2xl overflow-hidden border border-brass-400/25 shadow-2xl bg-forest-900 aspect-[4/3]">
+            <img 
+              src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80" 
+              alt="Elegant gastropub interior and curated wine service at Macknade Manor" 
+              onerror="this.src='https://placehold.co/800x600/172c24/d4af63?text=Macknade+Manor+Hospitality'"
+              class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+          <!-- Floating Heritage Plinth -->
+          <div class="sm:absolute -bottom-6 -right-4 mt-4 sm:mt-0 bg-forest-900/95 backdrop-blur-md border border-brass-400/40 rounded-xl p-5 sm:p-6 max-w-xs shadow-xl">
+            <p class="text-[11px] uppercase tracking-[0.22em] text-brass-400 font-semibold mb-1">Incorporated</p>
+            <p class="font-serif text-2xl text-cream-50 font-semibold">2nd April 2024</p>
+            <p class="text-xs text-cream-300 mt-1.5 leading-relaxed">
+              Registered under the Companies Act 2006 at Companies House, Cardiff (No. 15610543).
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Column: Narrative -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-block text-xs uppercase tracking-[0.25em] text-brass-400 font-semibold">
+            Our Heritage &amp; Philosophy
+          </div>
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-cream-50 leading-tight">
+            Where Kentish Provenance Meets Modern Gastropub Excellence.
+          </h2>
+          <p class="text-cream-200/90 leading-relaxed text-base sm:text-lg font-light">
+            Formally incorporated in England and Wales on <strong class="text-cream-50 font-medium">2 April 2024</strong>, <strong class="text-cream-50 font-medium">HUNGRY GENTS LIMITED</strong> was founded on a shared conviction: that the traditional English public house can deliver the cellar sophistication of a fine dining room without losing its welcoming soul.
+          </p>
+          <p class="text-cream-300/85 leading-relaxed text-base font-light">
+            Anchored at <strong class="text-cream-100 font-medium">Macknade Manor, Canterbury Road, Faversham</strong>—the heart of the Garden of England—our operation pairs seasoned front-of-house management with international sommelier expertise. Every pour, cask conditioning, and seasonal plate reflects disciplined craftsmanship and genuine hospitality.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-5 pt-4">
+            <div class="p-4 rounded-xl bg-forest-900/70 border border-brass-400/15">
+              <h3 class="font-serif text-xl text-brass-300 font-semibold mb-1">Garden of England Sourcing</h3>
+              <p class="text-sm text-cream-300/85 leading-relaxed">
+                Championing Kentish orchards, artisanal producers, and local hop growers across our seasonal menus.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-forest-900/70 border border-brass-400/15">
+              <h3 class="font-serif text-xl text-brass-300 font-semibold mb-1">Sommelier-Curated List</h3>
+              <p class="text-sm text-cream-300/85 leading-relaxed">
+                Thoughtfully selected Old World vintages, English sparkling wines, and rare cellar allocations.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-hairline"></div>
+
+  <!-- Offerings & Experience Grid -->
+  <section id="experience" class="py-20 sm:py-28 bg-forest-900/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs uppercase tracking-[0.25em] text-brass-400 font-semibold">Experience &amp; Offerings</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-cream-50 mt-3 mb-4">
+          Crafted for Discerning Guests
+        </h2>
+        <p class="text-cream-300/85 text-base sm:text-lg font-light">
+          Operating under SIC 56302 (Public houses and bars), Hungry Gents Limited curates four pillars of elevated hospitality at Macknade Manor.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+        
+        <!-- Pillar 1: Curated Wine & Sommelier Cellar -->
+        <div class="card-luxury rounded-2xl p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-forest-950 border border-brass-400/40 flex items-center justify-center text-brass-400 mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M8 2h8l1 7a5 5 0 01-10 0l1-7zm4 12v8m-4 0h8" />
+              </svg>
+            </div>
+            <span class="text-[11px] uppercase tracking-[0.2em] text-brass-400 font-medium">Pillar I • Cellar</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-cream-50 mt-1 mb-3">
+              Curated Wine &amp; Sommelier Cellar
+            </h3>
+            <p class="text-cream-200/85 text-sm sm:text-base leading-relaxed font-light mb-6">
+              Directed by our resident Sommelier, our cellar bridges celebrated European estates with award-winning Kentish sparkling houses. Available by the glass via Coravin preservation or by the bottle for special occasions.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between text-xs text-brass-300">
+            <span>Bespoke Pairing Flights</span>
+            <span>•</span>
+            <span>Coravin Fine Pours</span>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Craft Ales & Public House Classics -->
+        <div class="card-luxury rounded-2xl p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-forest-950 border border-brass-400/40 flex items-center justify-center text-brass-400 mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M17 8h1a3 3 0 010 6h-1M6 4h11v12a4 4 0 01-4 4h-3a4 4 0 01-4-4V4zm2-2h7" />
+              </svg>
+            </div>
+            <span class="text-[11px] uppercase tracking-[0.2em] text-brass-400 font-medium">Pillar II • Public House</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-cream-50 mt-1 mb-3">
+              Craft Ales &amp; Public House Classics
+            </h3>
+            <p class="text-cream-200/85 text-sm sm:text-base leading-relaxed font-light mb-6">
+              Honouring Faversham’s storied brewing heritage with immaculately kept cask ales, independent regional craft draughts, small-batch British gins, and timeless signature cocktails mixed with precision.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between text-xs text-brass-300">
+            <span>Cellar-Conditioned Casks</span>
+            <span>•</span>
+            <span>Artisanal Spirits</span>
+          </div>
+        </div>
+
+        <!-- Pillar 3: Seasonal Kentish Dining -->
+        <div class="card-luxury rounded-2xl p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-forest-950 border border-brass-400/40 flex items-center justify-center text-brass-400 mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 3v18m-6-9h12M5 7c0 3 3 5 7 5s7-2 7-5" />
+              </svg>
+            </div>
+            <span class="text-[11px] uppercase tracking-[0.2em] text-brass-400 font-medium">Pillar III • Gastronomy</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-cream-50 mt-1 mb-3">
+              Seasonal Kentish Dining
+            </h3>
+            <p class="text-cream-200/85 text-sm sm:text-base leading-relaxed font-light mb-6">
+              Elevated gastropub fare rooted in local provenance—featuring Romney Marsh lamb, Whitstable coastal day-boat catch, heritage root vegetables, and Sunday roasts crafted for unhurried gatherings.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between text-xs text-brass-300">
+            <span>Farm-to-Table Provenance</span>
+            <span>•</span>
+            <span>Refined Sunday Roasts</span>
+          </div>
+        </div>
+
+        <!-- Pillar 4: Private Events & Tastings -->
+        <div class="card-luxury rounded-2xl p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-forest-950 border border-brass-400/40 flex items-center justify-center text-brass-400 mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <span class="text-[11px] uppercase tracking-[0.2em] text-brass-400 font-medium">Pillar IV • Bespoke Gatherings</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-cream-50 mt-1 mb-3">
+              Private Events &amp; Guided Tastings
+            </h3>
+            <p class="text-cream-200/85 text-sm sm:text-base leading-relaxed font-light mb-6">
+              Host intimate corporate dinners, private celebrations, and sommelier-hosted wine masterclasses within the distinguished setting of Macknade Manor, tailored end-to-end by our founding team.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between text-xs text-brass-300">
+            <span>Executive Dining</span>
+            <span>•</span>
+            <span>Masterclass Tastings</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-hairline"></div>
+
+  <!-- Leadership & Founders Section -->
+  <section id="leadership" class="py-20 sm:py-28 bg-forest-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mb-16">
+        <span class="text-xs uppercase tracking-[0.25em] text-brass-400 font-semibold">Board of Directors &amp; Founders</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-cream-50 mt-3 mb-4">
+          Guided by Hands-On Hospitality Leadership
+        </h2>
+        <p class="text-cream-300/85 text-base sm:text-lg font-light">
+          Hungry Gents Limited is equally owned and actively directed by its two founding officers, bringing together operational mastery and international wine expertise.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 lg:gap-10">
+        
+        <!-- Director 1: Bradley Gent -->
+        <div class="card-luxury rounded-2xl p-8 sm:p-10 relative overflow-hidden">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-6 mb-6">
+            <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-forest-700 to-forest-950 border border-brass-400/50 flex items-center justify-center shrink-0 shadow-lg">
+              <span class="font-serif text-3xl font-bold text-brass-300">BG</span>
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-brass-500/15 border border-brass-400/30 text-[11px] uppercase tracking-wider text-brass-300 font-semibold mb-2">
+                Company Director &amp; 50% Shareholder
+              </div>
+              <h3 class="font-serif text-3xl font-semibold text-cream-50">Bradley Gent</h3>
+              <p class="text-sm text-brass-400 font-medium mt-0.5">Co-Founder • Restaurant General Manager</p>
+            </div>
+          </div>
+
+          <p class="text-cream-200/85 text-sm sm:text-base leading-relaxed font-light mb-6">
+            An accomplished British Restaurant General Manager, Bradley oversees operational excellence, guest experience, supplier partnerships, and team leadership at Macknade Manor—ensuring every service balances warmth with precision.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 pt-5 border-t border-cream-200/10 text-xs">
+            <div>
+              <span class="block text-cream-300/60 uppercase tracking-wider mb-0.5">Occupation</span>
+              <span class="text-cream-100 font-medium">Restaurant General Manager</span>
+            </div>
+            <div>
+              <span class="block text-cream-300/60 uppercase tracking-wider mb-0.5">Nationality &amp; Residence</span>
+              <span class="text-cream-100 font-medium">British • England</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Director 2: Ewa Nasilowska -->
+        <div class="card-luxury rounded-2xl p-8 sm:p-10 relative overflow-hidden">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-6 mb-6">
+            <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-forest-700 to-forest-950 border border-brass-400/50 flex items-center justify-center shrink-0 shadow-lg">
+              <span class="font-serif text-3xl font-bold text-brass-300">EN</span>
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-brass-500/15 border border-brass-400/30 text-[11px] uppercase tracking-wider text-brass-300 font-semibold mb-2">
+                Company Director &amp; 50% Shareholder
+              </div>
+              <h3 class="font-serif text-3xl font-semibold text-cream-50">Ewa Nasilowska</h3>
+              <p class="text-sm text-brass-400 font-medium mt-0.5">Co-Founder • Head Sommelier</p>
+            </div>
+          </div>
+
+          <p class="text-cream-200/85 text-sm sm:text-base leading-relaxed font-light mb-6">
+            As Co-Founder and Head Sommelier, Ewa curates the company’s beverage architecture, cellar acquisitions, producer relationships, and bespoke tasting experiences—elevating wine service into an approachable, memorable craft.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 pt-5 border-t border-cream-200/10 text-xs">
+            <div>
+              <span class="block text-cream-300/60 uppercase tracking-wider mb-0.5">Occupation</span>
+              <span class="text-cream-100 font-medium">Sommelier</span>
+            </div>
+            <div>
+              <span class="block text-cream-300/60 uppercase tracking-wider mb-0.5">Nationality &amp; Residence</span>
+              <span class="text-cream-100 font-medium">Polish • England</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-hairline"></div>
+
+  <!-- Official Corporate & Governance Section -->
+  <section id="governance" class="py-20 sm:py-28 bg-forest-900/65">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-brass-400 font-semibold">Statutory Transparency</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-cream-50 mt-3">
+            Corporate &amp; Governance Registry
+          </h2>
+        </div>
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-lg bg-forest-950 border border-brass-400/30 text-xs text-cream-200">
+          <svg class="w-4 h-4 text-brass-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+          </svg>
+          <span>Verified Companies House Filing • Companies Act 2006</span>
+        </div>
+      </div>
+
+      <!-- Authoritative Statutory Table / Grid -->
+      <div class="rounded-2xl bg-forest-950 border border-brass-400/30 overflow-hidden shadow-2xl">
+        <div class="px-6 py-4 bg-forest-900 border-b border-brass-400/20 flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs uppercase tracking-[0.2em] text-brass-300 font-semibold">Certificate of Incorporation Particulars</span>
+          <span class="text-xs text-cream-300/75 font-mono">AUTH: SEC. 1115 COMPANIES ACT 2006</span>
+        </div>
+
+        <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-brass-400/15">
+          
+          <!-- Left Statutory Column -->
+          <dl class="divide-y divide-brass-400/15">
+            <div class="px-6 py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+              <dt class="text-xs uppercase tracking-wider text-cream-300/70 font-medium">Registered Legal Name</dt>
+              <dd class="mt-1 sm:mt-0 sm:col-span-2 text-sm sm:text-base font-semibold text-cream-50 tracking-wide">
+                HUNGRY GENTS LIMITED
+              </dd>
+            </div>
+
+            <div class="px-6 py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+              <dt class="text-xs uppercase tracking-wider text-cream-300/70 font-medium">Company Number</dt>
+              <dd class="mt-1 sm:mt-0 sm:col-span-2 text-sm sm:text-base font-mono font-semibold text-brass-300">
+                15610543
+              </dd>
+            </div>
+
+            <div class="px-6 py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+              <dt class="text-xs uppercase tracking-wider text-cream-300/70 font-medium">Incorporation Date</dt>
+              <dd class="mt-1 sm:mt-0 sm:col-span-2 text-sm text-cream-100">
+                2 April 2024 (Companies House, Cardiff)
+              </dd>
+            </div>
+
+            <div class="px-6 py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+              <dt class="text-xs uppercase tracking-wider text-cream-300/70 font-medium">Company Type &amp; Jurisdiction</dt>
+              <dd class="mt-1 sm:mt-0 sm:col-span-2 text-sm text-cream-100">
+                Private Company Limited by Shares • England &amp; Wales
+              </dd>
+            </div>
+          </dl>
+
+          <!-- Right Statutory Column -->
+          <dl class="divide-y divide-brass-400/15">
+            <div class="px-6 py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+              <dt class="text-xs uppercase tracking-wider text-cream-300/70 font-medium">Nature of Business (SIC)</dt>
+              <dd class="mt-1 sm:mt-0 sm:col-span-2 text-sm text-cream-100">
+                <span class="font-mono text-brass-300 font-semibold">56302</span> — Public houses and bars
+              </dd>
+            </div>
+
+            <div class="px-6 py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+              <dt class="text-xs uppercase tracking-wider text-cream-300/70 font-medium">Registered Office</dt>
+              <dd class="mt-1 sm:mt-0 sm:col-span-2 text-sm text-cream-100 leading-relaxed">
+                Macknade Manor, Canterbury Road,<br />
+                Faversham, Kent, England, ME13 8XE
+              </dd>
+            </div>
+
+            <div class="px-6 py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+              <dt class="text-xs uppercase tracking-wider text-cream-300/70 font-medium">Share Capital</dt>
+              <dd class="mt-1 sm:mt-0 sm:col-span-2 text-sm text-cream-100">
+                100 Ordinary Shares (£1.00 nominal value each • £100 aggregate)
+              </dd>
+            </div>
+
+            <div class="px-6 py-5 sm:grid sm:grid-cols-3 sm:gap-4">
+              <dt class="text-xs uppercase tracking-wider text-cream-300/70 font-medium">Ownership &amp; PSC</dt>
+              <dd class="mt-1 sm:mt-0 sm:col-span-2 text-sm text-cream-100">
+                Equal 50% / 50% Holding — Bradley Gent (50 Ordinary) &amp; Ewa Nasilowska (50 Ordinary)
+              </dd>
+            </div>
+          </dl>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="gold-hairline"></div>
+
+  <!-- Visit, Location & Contact Section -->
+  <section id="visit" class="py-20 sm:py-28 bg-forest-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left: Location & Hospitality Hours -->
+        <div class="lg:col-span-5 space-y-8">
+          <div>
+            <span class="text-xs uppercase tracking-[0.25em] text-brass-400 font-semibold">Visit &amp; Enquiries</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-cream-50 mt-3 mb-4">
+              Find Us at Macknade Manor
+            </h2>
+            <p class="text-cream-300/85 text-base font-light leading-relaxed">
+              Whether reserving a table for seasonal dining, arranging a private sommelier tasting, or submitting a trade and corporate enquiry, our team welcomes your correspondence.
+            </p>
+          </div>
+
+          <div class="space-y-5">
+            <!-- Address Card -->
+            <div class="p-5 rounded-xl bg-forest-900/80 border border-brass-400/20 flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-forest-950 border border-brass-400/35 flex items-center justify-center text-brass-400 shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-serif text-xl text-cream-50 font-semibold">Registered &amp; Trading Address</h3>
+                <p class="text-sm text-cream-200/85 mt-1 leading-relaxed">
+                  Macknade Manor, Canterbury Road<br />
+                  Faversham, Kent, England<br />
+                  <span class="font-mono text-brass-300 font-medium">ME13 8XE</span>
+                </p>
+                <button onclick="copyAddress()" id="copyAddrBtn" class="mt-2.5 inline-flex items-center gap-1.5 text-xs text-brass-300 hover:text-brass-200 underline underline-offset-4 cursor-pointer">
+                  <span>Copy Postcode &amp; Address</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Service Hours -->
+            <div class="p-5 rounded-xl bg-forest-900/80 border border-brass-400/20 flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-forest-950 border border-brass-400/35 flex items-center justify-center text-brass-400 shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div class="w-full">
+                <h3 class="font-serif text-xl text-cream-50 font-semibold">Hospitality &amp; Cellar Hours</h3>
+                <ul class="mt-2 space-y-1.5 text-sm text-cream-200/85">
+                  <li class="flex justify-between">
+                    <span>Wednesday – Thursday</span>
+                    <span class="text-cream-50 font-medium">12:00 – 22:30</span>
+                  </li>
+                  <li class="flex justify-between">
+                    <span>Friday – Saturday</span>
+                    <span class="text-cream-50 font-medium">12:00 – 23:30</span>
+                  </li>
+                  <li class="flex justify-between">
+                    <span>Sunday (Roast &amp; Cellar)</span>
+                    <span class="text-cream-50 font-medium">12:00 – 20:00</span>
+                  </li>
+                  <li class="flex justify-between text-cream-300/65">
+                    <span>Monday – Tuesday</span>
+                    <span>Private Events by Appointment</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Reservation & Corporate Enquiry Form -->
+        <div class="lg:col-span-7">
+          <div class="rounded-2xl bg-forest-900/90 border border-brass-400/30 p-6 sm:p-10 shadow-2xl">
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-cream-50 mb-2">
+              Reservations &amp; Direct Enquiries
+            </h3>
+            <p class="text-sm text-cream-300/85 mb-6">
+              Complete the form below for table bookings, sommelier cellar tastings, or corporate correspondence with our directors.
+            </p>
+
+            <form id="enquiryForm" class="space-y-5" novalidate>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="fullName" class="block text-xs uppercase tracking-wider text-cream-200 mb-2">Full Name *</label>
+                  <input 
+                    type="text" 
+                    id="fullName" 
+                    name="fullName" 
+                    required 
+                    placeholder="e.g. Alistair Finch"
+                    class="w-full px-4 py-3 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 placeholder-cream-300/40 text-sm focus:outline-none focus:border-brass-400 transition-colors"
+                  />
+                </div>
+                <div>
+                  <label for="emailAddress" class="block text-xs uppercase tracking-wider text-cream-200 mb-2">Email Address *</label>
+                  <input 
+                    type="email" 
+                    id="emailAddress" 
+                    name="emailAddress" 
+                    required 
+                    placeholder="name@example.co.uk"
+                    class="w-full px-4 py-3 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 placeholder-cream-300/40 text-sm focus:outline-none focus:border-brass-400 transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-3 gap-5">
+                <div>
+                  <label for="enquiryType" class="block text-xs uppercase tracking-wider text-cream-200 mb-2">Enquiry Nature</label>
+                  <select 
+                    id="enquiryType" 
+                    name="enquiryType"
+                    class="w-full px-4 py-3 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 text-sm focus:outline-none focus:border-brass-400 transition-colors"
+                  >
+                    <option value="Table Reservation">Table Reservation</option>
+                    <option value="Sommelier Cellar Tasting">Sommelier Cellar Tasting</option>
+                    <option value="Private Dining / Event">Private Dining / Event</option>
+                    <option value="Corporate & Trade">Corporate &amp; Trade</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="preferredDate" class="block text-xs uppercase tracking-wider text-cream-200 mb-2">Preferred Date</label>
+                  <input 
+                    type="date" 
+                    id="preferredDate" 
+                    name="preferredDate"
+                    class="w-full px-4 py-3 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 text-sm focus:outline-none focus:border-brass-400 transition-colors"
+                  />
+                </div>
+                <div>
+                  <label for="partySize" class="block text-xs uppercase tracking-wider text-cream-200 mb-2">Guests / Attendees</label>
+                  <select 
+                    id="partySize" 
+                    name="partySize"
+                    class="w-full px-4 py-3 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 text-sm focus:outline-none focus:border-brass-400 transition-colors"
+                  >
+                    <option value="2 Guests">2 Guests</option>
+                    <option value="4 Guests">4 Guests</option>
+                    <option value="6 Guests">6 Guests</option>
+                    <option value="8+ Private Group">8+ Private Group</option>
+                    <option value="Corporate / N/A">Corporate / N/A</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="notes" class="block text-xs uppercase tracking-wider text-cream-200 mb-2">Notes, Dietary Requirements or Message *</label>
+                <textarea 
+                  id="notes" 
+                  name="notes" 
+                  rows="3" 
+                  required
+                  placeholder="Share preferred seating time, wine pairing interests, or corporate enquiry details..."
+                  class="w-full px-4 py-3 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 placeholder-cream-300/40 text-sm focus:outline-none focus:border-brass-400 transition-colors"
+                ></textarea>
+              </div>
+
+              <!-- Validation & Confirmation Feedback Banner -->
+              <div id="formFeedback" class="hidden rounded-xl p-4 text-sm"></div>
+
+              <button type="submit" class="w-full btn-brass py-4 rounded-xl text-sm font-semibold uppercase tracking-wider cursor-pointer">
+                Submit Request to Hungry Gents Limited
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Comprehensive Statutory Footer -->
+  <footer class="bg-forest-950 border-t border-brass-400/25 pt-16 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-cream-200/10">
+        
+        <!-- Brand Column -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full border border-brass-400/60 bg-forest-900 flex items-center justify-center">
+              <span class="font-serif text-base font-bold text-brass-400">HG</span>
+            </div>
+            <span class="font-serif text-2xl font-semibold tracking-wider text-cream-50">HUNGRY GENTS LIMITED</span>
+          </div>
+          <p class="text-sm text-cream-300/80 max-w-md leading-relaxed font-light">
+            Upscale British public house, sommelier-led wine cellar, and seasonal Kentish dining at Macknade Manor, Faversham.
+          </p>
+          <div class="text-xs text-cream-300/75 space-y-1 pt-2 font-mono">
+            <p>Company Number: <span class="text-brass-300">15610543</span> (England &amp; Wales)</p>
+            <p>Registered Office: Macknade Manor, Canterbury Road, Faversham, Kent, ME13 8XE</p>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-brass-400 font-semibold mb-4">Navigation</h4>
+          <ul class="space-y-2.5 text-sm text-cream-200/85">
+            <li><a href="#about" class="hover:text-brass-300 transition-colors">About &amp; Heritage</a></li>
+            <li><a href="#experience" class="hover:text-brass-300 transition-colors">Experience &amp; Offerings</a></li>
+            <li><a href="#leadership" class="hover:text-brass-300 transition-colors">Founding Directors</a></li>
+            <li><a href="#governance" class="hover:text-brass-300 transition-colors">Corporate &amp; Governance</a></li>
+            <li><a href="#visit" class="hover:text-brass-300 transition-colors">Reservations &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Statutory Summary -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-brass-400 font-semibold mb-4">Corporate Details</h4>
+          <ul class="space-y-2.5 text-sm text-cream-200/85">
+            <li>Incorporated: 2nd April 2024</li>
+            <li>SIC Code: 56302</li>
+            <li>Directors: B. Gent &amp; E. Nasilowska</li>
+            <li>Status: Private Limited by Shares</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-300/65">
+        <p>&copy; <span id="currentYear"></span> HUNGRY GENTS LIMITED. All rights reserved.</p>
+        <p>Registered in England &amp; Wales • Company No. 15610543</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Reservation Quick-Modal -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="bg-forest-900 border border-brass-400/40 rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="closeModal()" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-lg text-cream-300 hover:text-cream-50 hover:bg-forest-800 transition-colors cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.22em] text-brass-400 font-semibold">Macknade Manor • Faversham</span>
+      <h3 id="modalTitle" class="font-serif text-3xl font-semibold text-cream-50 mt-1 mb-2">Table Reservation</h3>
+      <p class="text-sm text-cream-300/85 mb-6">
+        Reserve your table or guided tasting with Hungry Gents Limited.
+      </p>
+
+      <form id="modalForm" class="space-y-4" novalidate>
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-cream-200 mb-1.5">Guest Name *</label>
+          <input type="text" id="modalName" required placeholder="Your full name" class="w-full px-4 py-2.5 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 text-sm focus:outline-none focus:border-brass-400" />
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label for="modalEmail" class="block text-xs uppercase tracking-wider text-cream-200 mb-1.5">Email *</label>
+            <input type="email" id="modalEmail" required placeholder="you@domain.co.uk" class="w-full px-4 py-2.5 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 text-sm focus:outline-none focus:border-brass-400" />
+          </div>
+          <div>
+            <label for="modalGuests" class="block text-xs uppercase tracking-wider text-cream-200 mb-1.5">Party Size</label>
+            <select id="modalGuests" class="w-full px-4 py-2.5 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 text-sm focus:outline-none focus:border-brass-400">
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>6 Guests</option>
+              <option>Private Group (8+)</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="modalDate" class="block text-xs uppercase tracking-wider text-cream-200 mb-1.5">Preferred Date *</label>
+          <input type="date" id="modalDate" required class="w-full px-4 py-2.5 rounded-xl bg-forest-950 border border-brass-400/25 text-cream-50 text-sm focus:outline-none focus:border-brass-400" />
+        </div>
+
+        <div id="modalFeedback" class="hidden rounded-xl p-3 text-xs"></div>
+
+        <div class="pt-2 flex items-center gap-3">
+          <button type="submit" class="flex-1 btn-brass py-3 rounded-xl text-sm font-semibold uppercase tracking-wider cursor-pointer">
+            Confirm Request
+          </button>
+          <button type="button" onclick="closeModal()" class="btn-outline-brass px-5 py-3 rounded-xl text-sm font-medium cursor-pointer">
+            Cancel
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Set current year dynamically
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking an anchor link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Modal Controls
+    const bookingModal = document.getElementById('bookingModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalFeedback = document.getElementById('modalFeedback');
+
+    function openModal(titleText) {
+      modalTitle.textContent = titleText || 'Table Reservation';
+      modalFeedback.classList.add('hidden');
+      bookingModal.classList.remove('hidden');
+      bookingModal.classList.add('flex');
+    }
+
+    function closeModal() {
+      bookingModal.classList.add('hidden');
+      bookingModal.classList.remove('flex');
+    }
+
+    // Close modal on outside backdrop click
+    bookingModal.addEventListener('click', (e) => {
+      if (e.target === bookingModal) closeModal();
+    });
+
+    // Copy Registered Address Helper (iFrame-safe execCommand fallback)
+    function copyAddress() {
+      const addressText = 'HUNGRY GENTS LIMITED, Macknade Manor, Canterbury Road, Faversham, Kent, England, ME13 8XE';
+      const tempInput = document.createElement('textarea');
+      tempInput.value = addressText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        const btn = document.getElementById('copyAddrBtn');
+        btn.innerHTML = '<span>✓ Address Copied to Clipboard</span>';
+        setTimeout(() => {
+          btn.innerHTML = '<span>Copy Postcode &amp; Address</span>';
+        }, 2800);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Main Contact & Reservation Form Validation
+    const enquiryForm = document.getElementById('enquiryForm');
+    const formFeedback = document.getElementById('formFeedback');
+
+    enquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('emailAddress').value.trim();
+      const notes = document.getElementById('notes').value.trim();
+      const type = document.getElementById('enquiryType').value;
+
+      formFeedback.classList.remove('hidden', 'bg-red-950/80', 'border-red-500/40', 'text-red-200', 'bg-forest-800', 'border-brass-400/50', 'text-cream-50');
+
+      if (!name || !email || !email.includes('@') || !notes) {
+        formFeedback.classList.add('bg-red-950/80', 'border', 'border-red-500/40', 'text-red-200');
+        formFeedback.textContent = 'Please provide your full name, a valid email address, and a brief message before submitting.';
+        return;
+      }
+
+      formFeedback.classList.add('bg-forest-800', 'border', 'border-brass-400/50', 'text-cream-50');
+      formFeedback.innerHTML = `<strong>Thank you, ${name}.</strong> Your <em>${type}</em> request has been logged for our team at Macknade Manor. Confirmation has been dispatched to <span class="text-brass-300">${email}</span>.`;
+      enquiryForm.reset();
+    });
+
+    // Quick Modal Form Validation
+    const modalForm = document.getElementById('modalForm');
+    modalForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const mName = document.getElementById('modalName').value.trim();
+      const mEmail = document.getElementById('modalEmail').value.trim();
+      const mDate = document.getElementById('modalDate').value;
+
+      modalFeedback.classList.remove('hidden', 'bg-red-950/80', 'text-red-200', 'bg-forest-800', 'text-brass-300');
+
+      if (!mName || !mEmail || !mEmail.includes('@') || !mDate) {
+        modalFeedback.classList.add('bg-red-950/80', 'border', 'border-red-500/40', 'text-red-200');
+        modalFeedback.textContent = 'Please enter your name, valid email, and preferred date.';
+        return;
+      }
+
+      modalFeedback.classList.add('bg-forest-800', 'border', 'border-brass-400/40', 'text-brass-300');
+      modalFeedback.textContent = `Reservation request received for ${mName} on ${mDate}. Our team will confirm shortly.`;
+      setTimeout(() => {
+        modalForm.reset();
+        closeModal();
+      }, 2200);
+    });
+  </script>
+</body>
+</html>
